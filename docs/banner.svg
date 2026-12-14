@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6A3FD6"/>
+      <stop offset="0.55" stop-color="#8E5BEA"/>
+      <stop offset="1" stop-color="#FF8A65"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#B9D3EE" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="400" rx="36" fill="url(#bg)"/>
+
+  <!-- decorative Material shapes -->
+  <circle cx="1120" cy="40" r="110" fill="#ffffff" opacity="0.08"/>
+  <path d="M90 330c40-60 120-60 160 0s120 60 160 0" fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="14" stroke-linecap="round"/>
+  <g transform="translate(1040 300) rotate(18)" opacity="0.16">
+    <path d="M0-70 20-20 70-20 30 10 45 60 0 30-45 60-30 10-70-20-20-20Z" fill="#fff"/>
+  </g>
+
+  <!-- title -->
+  <text x="80" y="170" font-family="Roboto, 'Segoe UI', Arial, sans-serif" font-size="112" font-weight="900" fill="#ffffff">Kajet</text>
+  <text x="84" y="228" font-family="Roboto, 'Segoe UI', Arial, sans-serif" font-size="34" font-weight="500" fill="#ffffff" fill-opacity="0.95">Notatki do szkoły na tablet z Androidem</text>
+  <g font-family="Roboto, 'Segoe UI', Arial, sans-serif" font-size="22" font-weight="600" fill="#3B0B93">
+    <rect x="84" y="262" width="160" height="44" rx="22" fill="#ffffff"/>
+    <text x="164" y="291" text-anchor="middle">✏️ Rysik</text>
+    <rect x="256" y="262" width="186" height="44" rx="22" fill="#ffffff"/>
+    <text x="349" y="291" text-anchor="middle">📐 Linijka</text>
+    <rect x="454" y="262" width="168" height="44" rx="22" fill="#ffffff"/>
+    <text x="538" y="291" text-anchor="middle">π Symbole</text>
+  </g>
+
+  <!-- notebook page mockup -->
+  <g transform="translate(760 60) rotate(6)">
+    <rect x="0" y="0" width="330" height="290" rx="18" fill="#ffffff"/>
+    <rect x="0" y="0" width="330" height="290" rx="18" fill="url(#grid)"/>
+    <rect x="0" y="0" width="22" height="290" rx="10" fill="#21005D" opacity="0.85"/>
+    <rect x="48" y="66" width="200" height="26" fill="#FFEB3B" opacity="0.55"/>
+    <path d="M52 86c14-26 22 10 34-6s16-18 26 0 14 8 22-4 18 6 30-2" fill="none" stroke="#1E4FD8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="52" y="146" font-family="Georgia, serif" font-size="30" font-style="italic" fill="#1B1B1F">Δ = b² − 4ac</text>
+    <line x1="52" y1="196" x2="290" y2="196" stroke="#D32F2F" stroke-width="4" stroke-linecap="round"/>
+    <path d="M60 260 L150 206 L240 260 Z" fill="none" stroke="#2E7D32" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+</svg>

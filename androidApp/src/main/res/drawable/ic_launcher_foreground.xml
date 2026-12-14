@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Kajet: notebook with a pen stroke, on a 108dp adaptive canvas (safe zone 66dp) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- notebook body -->
+    <path android:fillColor="#EADDFF"
+        android:pathData="M36,30h32a6,6 0,0 1,6 6v36a6,6 0,0 1,-6 6h-32a4,4 0,0 1,-4 -4v-40a4,4 0,0 1,4 -4z" />
+    <!-- spine -->
+    <path android:fillColor="#21005D"
+        android:pathData="M32,34a4,4 0,0 1,4 -4h4v48h-4a4,4 0,0 1,-4 -4z" />
+    <!-- lines -->
+    <path android:strokeColor="#9A82DB" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M47,44h19M47,52h19M47,60h12" />
+    <!-- handwritten squiggle -->
+    <path android:strokeColor="#21005D" android:strokeWidth="3.2" android:strokeLineCap="round"
+        android:strokeLineJoin="round" android:fillColor="#00000000"
+        android:pathData="M46,69c4,-6 6,4 10,-1s5,-5 8,0s4,2 6,-1" />
+</vector>
